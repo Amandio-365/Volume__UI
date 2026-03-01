@@ -1,0 +1,374 @@
+[gd_scene load_steps=17 format=3 uid="uid://dejg53qi7gsvf"]
+
+[ext_resource type="Script" uid="uid://bejtj6jad2wuv" path="res://Volume__UI/volume_ui.gd" id="1_bne2w"]
+[ext_resource type="Texture2D" uid="uid://b8g7ay2by7uiq" path="res://bg_Info/bg_Info.png" id="1_jdmlk"]
+[ext_resource type="AudioStream" uid="uid://c5pmanmgkr6fy" path="res://Suspend_UI/科幻神秘弦乐_耳聆网_[声音ID：11723].wav" id="3_aaju7"]
+
+[sub_resource type="FontFile" id="FontFile_bne2w"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/17/0/ascent = 0.0
+cache/0/17/0/descent = 0.0
+cache/0/17/0/underline_position = 0.0
+cache/0/17/0/underline_thickness = 0.0
+cache/0/17/0/scale = 1.0
+cache/0/18/0/ascent = 0.0
+cache/0/18/0/descent = 0.0
+cache/0/18/0/underline_position = 0.0
+cache/0/18/0/underline_thickness = 0.0
+cache/0/18/0/scale = 1.0
+cache/0/19/0/ascent = 0.0
+cache/0/19/0/descent = 0.0
+cache/0/19/0/underline_position = 0.0
+cache/0/19/0/underline_thickness = 0.0
+cache/0/19/0/scale = 1.0
+cache/0/30/0/ascent = 0.0
+cache/0/30/0/descent = 0.0
+cache/0/30/0/underline_position = 0.0
+cache/0/30/0/underline_thickness = 0.0
+cache/0/30/0/scale = 1.0
+cache/0/50/0/ascent = 0.0
+cache/0/50/0/descent = 0.0
+cache/0/50/0/underline_position = 0.0
+cache/0/50/0/underline_thickness = 0.0
+cache/0/50/0/scale = 1.0
+cache/0/60/0/ascent = 0.0
+cache/0/60/0/descent = 0.0
+cache/0/60/0/underline_position = 0.0
+cache/0/60/0/underline_thickness = 0.0
+cache/0/60/0/scale = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_aaju7"]
+font = SubResource("FontFile_bne2w")
+font_size = 60
+font_color = Color(0.39607844, 0.08235294, 0.12156863, 1)
+outline_size = 11
+outline_color = Color(0.8980392, 0.9882353, 1, 1)
+shadow_size = 25
+shadow_color = Color(0, 0, 0, 1)
+
+[sub_resource type="FontFile" id="FontFile_aaju7"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/1/0/ascent = 0.0
+cache/0/1/0/descent = 0.0
+cache/0/1/0/underline_position = 0.0
+cache/0/1/0/underline_thickness = 0.0
+cache/0/1/0/scale = 1.0
+cache/0/50/0/ascent = 0.0
+cache/0/50/0/descent = 0.0
+cache/0/50/0/underline_position = 0.0
+cache/0/50/0/underline_thickness = 0.0
+cache/0/50/0/scale = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6tra3"]
+bg_color = Color(0.2509804, 0.49803922, 0.9607843, 1)
+border_width_left = 20
+border_width_top = 20
+border_width_right = 20
+border_width_bottom = 20
+border_color = Color(0, 0.7137255, 0.8, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+expand_margin_left = 10.0
+expand_margin_top = 10.0
+expand_margin_right = 10.0
+expand_margin_bottom = 10.0
+shadow_color = Color(0, 0, 0, 1)
+shadow_size = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1bvwm"]
+bg_color = Color(0.5590104, 0.49842554, 0.93231857, 1)
+border_width_left = 20
+border_width_top = 20
+border_width_right = 20
+border_width_bottom = 20
+border_color = Color(0.7953716, 0.7404287, 0.99065596, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+expand_margin_left = 10.0
+expand_margin_top = 10.0
+expand_margin_right = 10.0
+expand_margin_bottom = 10.0
+shadow_color = Color(0, 0, 0, 1)
+shadow_size = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tswk2"]
+bg_color = Color(0.14901961, 0.7019608, 0.81960785, 1)
+border_width_left = 20
+border_width_top = 20
+border_width_right = 20
+border_width_bottom = 20
+border_color = Color(0.540645, 0.9562933, 0.9926571, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+expand_margin_left = 10.0
+expand_margin_top = 10.0
+expand_margin_right = 10.0
+expand_margin_bottom = 10.0
+shadow_color = Color(0, 0, 0, 1)
+shadow_size = 10
+
+[sub_resource type="FontFile" id="FontFile_6tra3"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/40/0/ascent = 0.0
+cache/0/40/0/descent = 0.0
+cache/0/40/0/underline_position = 0.0
+cache/0/40/0/underline_thickness = 0.0
+cache/0/40/0/scale = 1.0
+cache/0/41/0/ascent = 0.0
+cache/0/41/0/descent = 0.0
+cache/0/41/0/underline_position = 0.0
+cache/0/41/0/underline_thickness = 0.0
+cache/0/41/0/scale = 1.0
+cache/0/42/0/ascent = 0.0
+cache/0/42/0/descent = 0.0
+cache/0/42/0/underline_position = 0.0
+cache/0/42/0/underline_thickness = 0.0
+cache/0/42/0/scale = 1.0
+cache/0/43/0/ascent = 0.0
+cache/0/43/0/descent = 0.0
+cache/0/43/0/underline_position = 0.0
+cache/0/43/0/underline_thickness = 0.0
+cache/0/43/0/scale = 1.0
+cache/0/44/0/ascent = 0.0
+cache/0/44/0/descent = 0.0
+cache/0/44/0/underline_position = 0.0
+cache/0/44/0/underline_thickness = 0.0
+cache/0/44/0/scale = 1.0
+cache/0/45/0/ascent = 0.0
+cache/0/45/0/descent = 0.0
+cache/0/45/0/underline_position = 0.0
+cache/0/45/0/underline_thickness = 0.0
+cache/0/45/0/scale = 1.0
+cache/0/46/0/ascent = 0.0
+cache/0/46/0/descent = 0.0
+cache/0/46/0/underline_position = 0.0
+cache/0/46/0/underline_thickness = 0.0
+cache/0/46/0/scale = 1.0
+cache/0/47/0/ascent = 0.0
+cache/0/47/0/descent = 0.0
+cache/0/47/0/underline_position = 0.0
+cache/0/47/0/underline_thickness = 0.0
+cache/0/47/0/scale = 1.0
+cache/0/48/0/ascent = 0.0
+cache/0/48/0/descent = 0.0
+cache/0/48/0/underline_position = 0.0
+cache/0/48/0/underline_thickness = 0.0
+cache/0/48/0/scale = 1.0
+cache/0/49/0/ascent = 0.0
+cache/0/49/0/descent = 0.0
+cache/0/49/0/underline_position = 0.0
+cache/0/49/0/underline_thickness = 0.0
+cache/0/49/0/scale = 1.0
+cache/0/50/0/ascent = 0.0
+cache/0/50/0/descent = 0.0
+cache/0/50/0/underline_position = 0.0
+cache/0/50/0/underline_thickness = 0.0
+cache/0/50/0/scale = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_1bvwm"]
+font = SubResource("FontFile_6tra3")
+font_size = 50
+font_color = Color(0.47843137, 0, 0.023529412, 1)
+outline_size = 10
+shadow_size = 25
+shadow_color = Color(0, 0, 0, 1)
+
+[sub_resource type="FontFile" id="FontFile_jdmlk"]
+cache/0/50/0/ascent = 0.0
+cache/0/50/0/descent = 0.0
+cache/0/50/0/underline_position = 0.0
+cache/0/50/0/underline_thickness = 0.0
+cache/0/50/0/scale = 1.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_bne2w"]
+font = SubResource("FontFile_jdmlk")
+font_size = 50
+font_color = Color(0.41346171, 0.0189095, 1.4439226e-07, 1)
+outline_size = 10
+shadow_size = 25
+shadow_color = Color(0, 0, 0, 1)
+
+[sub_resource type="FontFile" id="FontFile_1bvwm"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/40/0/ascent = 0.0
+cache/0/40/0/descent = 0.0
+cache/0/40/0/underline_position = 0.0
+cache/0/40/0/underline_thickness = 0.0
+cache/0/40/0/scale = 1.0
+
+[sub_resource type="FontFile" id="FontFile_tswk2"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/50/0/ascent = 0.0
+cache/0/50/0/descent = 0.0
+cache/0/50/0/underline_position = 0.0
+cache/0/50/0/underline_thickness = 0.0
+cache/0/50/0/scale = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_vdwk8"]
+font = SubResource("FontFile_tswk2")
+font_size = 50
+font_color = Color(0.57012105, 0, 0.017435027, 1)
+outline_size = 10
+shadow_size = 25
+shadow_color = Color(0, 0, 0, 1)
+
+[node name="VolumeUi" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1152.0
+offset_bottom = -648.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bne2w")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+modulate = Color(1, 1, 1, 0.54509807)
+z_index = -1
+layout_mode = 0
+offset_left = -50.0
+offset_top = -21.0
+offset_right = 1230.0
+offset_bottom = 699.0
+texture = ExtResource("1_jdmlk")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 372.0
+offset_top = 39.0
+offset_right = 729.0
+offset_bottom = 128.0
+text = "设置"
+label_settings = SubResource("LabelSettings_aaju7")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Back" type="Button" parent="."]
+layout_mode = 0
+offset_left = 856.0
+offset_top = 514.0
+offset_right = 1102.0
+offset_bottom = 621.0
+theme_override_colors/font_color = Color(0.5743455, 0, 0.018846318, 1)
+theme_override_colors/font_pressed_color = Color(0.05490196, 0.16862746, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0.7372549, 0.09019608, 1)
+theme_override_fonts/font = SubResource("FontFile_aaju7")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_6tra3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1bvwm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tswk2")
+text = "返回"
+
+[node name="HSlider" type="HSlider" parent="."]
+layout_mode = 0
+offset_left = 498.0
+offset_top = 168.0
+offset_right = 975.0
+offset_bottom = 294.0
+max_value = 1.0
+step = 0.01
+
+[node name="Label" type="Label" parent="HSlider"]
+layout_mode = 0
+offset_left = -411.0
+offset_top = -15.0
+offset_right = -52.0
+offset_bottom = 122.0
+text = "调节音量
+ Volume Control"
+label_settings = SubResource("LabelSettings_1bvwm")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CheckButton" type="CheckButton" parent="."]
+layout_mode = 0
+offset_left = 475.0
+offset_top = 318.0
+offset_right = 519.0
+offset_bottom = 348.31424
+scale = Vector2(4.157318, 4.9811554)
+
+[node name="mute" type="Label" parent="."]
+layout_mode = 0
+offset_left = 85.0
+offset_top = 316.0
+offset_right = 447.0
+offset_bottom = 470.0
+text = "静音控制
+Mute Control"
+label_settings = SubResource("LabelSettings_bne2w")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Save" type="Button" parent="."]
+layout_mode = 0
+offset_left = 525.0
+offset_top = 522.0
+offset_right = 719.0
+offset_bottom = 612.0
+theme_override_colors/font_color = Color(0.99607843, 0.14901961, 0.16862746, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 0.16862746, 1)
+theme_override_colors/font_hover_color = Color(0.21960784, 0.14509805, 0.9490196, 1)
+theme_override_fonts/font = SubResource("FontFile_1bvwm")
+theme_override_font_sizes/font_size = 40
+text = "Save"
+
+[node name="Label" type="Label" parent="Save"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -477.0
+offset_top = -35.0
+offset_right = -221.0
+offset_bottom = 26.0
+text = "保存游戏进度并退出
+Save and Exit"
+label_settings = SubResource("LabelSettings_vdwk8")
+horizontal_alignment = 1
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_aaju7")
+volume_db = -10.0
+autoplay = true
+
+[connection signal="pressed" from="Back" to="." method="_on_back_pressed"]
+[connection signal="value_changed" from="HSlider" to="." method="_on_h_slider_value_changed"]
+[connection signal="toggled" from="CheckButton" to="." method="_on_check_button_toggled"]
+[connection signal="pressed" from="Save" to="." method="_on_save_pressed"]
